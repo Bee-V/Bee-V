@@ -1,24 +1,13 @@
 ##  🌸 Bem-vindos ao meu Github! 🌸
 
-<!--
-**Bee-V/Bee-V** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-
 🐝 Me chamo Bianca (Bee)\
 📚 Estudante de ADS\
 💻 Desenvolvimento Full Stack\
-🔒 Aspirante a Analista de Cibersegurança.
+🔒 Aspirante a Analista de Cibersegurança
+
+📫 [Acesse meu Linkedin](https://www.linkedin.com/in/bianca-v-42b240246/?skipRedirect=true)\
+📖 [Me acompanhe na DIO](https://web.dio.me/users/beebeeh_veras/?tab=achievements)
+
 ![Minha imagem](avatar.png)
  ## Linguagens de Programação
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
@@ -28,7 +17,4 @@ Here are some ideas to get you started:
 ## Banco de dados
 ![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
 
-## Me encontre
-📖 Minha conta na [DIO](https://web.dio.me/users/beebeeh_veras/?tab=achievements)
 
-📫 Meu [Linkedin](https://www.linkedin.com/in/bianca-v-42b240246/?skipRedirect=true)
